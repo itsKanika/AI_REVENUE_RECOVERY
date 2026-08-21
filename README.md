@@ -227,16 +227,8 @@ MIT License — Free for personal and commercial use.
 
 ## 📬 Contact
 
-**Team Name:** [Your Team Name]  
+
 **Hackathon:** Razorpay Hackathon 2026  
 **Track:** Track 3: AI Revenue Recovery
 
 ---
-
-## ⭐ Show Your Support
-
-If you found this project helpful, please give it a ⭐ on GitHub!
-
----
-
-**Built in 48 hours. Zero cost. Ready to deploy.** 🚀
