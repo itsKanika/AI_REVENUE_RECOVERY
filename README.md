@@ -2,11 +2,6 @@
 
 ### AI-Powered Refund Intelligence for Razorpay Merchants
 
-
-
-
-
-
 [![React](https://img.shields.io/badge/React-18.x-blue)](https://reactjs.org/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-3.x-38bdf8)](https://tailwindcss.com/)
 [![Razorpay](https://img.shields.io/badge/Razorpay-API-0C53A7)](https://razorpay.com/)
@@ -52,7 +47,16 @@
 | **Responsive Design** | Works on desktop and mobile |
 
 ---
+## Demo Images
+<img width="1237" height="802" alt="Screenshot 2026-08-21 at 5 00 11 PM" src="https://github.com/user-attachments/assets/b2c55060-8693-45fa-93f6-bb4bc8dc3080" />
+<img width="1196" height="809" alt="Screenshot 2026-08-21 at 5 00 52 PM" src="https://github.com/user-attachments/assets/35b312b5-28da-48a3-8180-5e30d4e319ef" />
+<img width="1058" height="757" alt="Screenshot 2026-08-21 at 5 01 26 PM" src="https://github.com/user-attachments/assets/51866411-a71a-429d-82e9-94b345e5cb8c" />
 
+<img width="1071" height="763" alt="Screenshot 2026-08-21 at 5 01 38 PM" src="https://github.com/user-attachments/assets/50c38fe2-f9a3-4bac-a2c0-d789e3f05a16" />
+
+
+
+_____
 ## 🛠️ Tech Stack
 
 | Component | Technology |
@@ -61,7 +65,7 @@
 | API Client | Axios |
 | AI Integration | Groq API (LLaMA 3 70B) |
 | Payment Gateway | Razorpay Test API |
-| Hosting | Vercel / Netlify |
+
 
 ---
 
@@ -79,7 +83,7 @@
 
 ```bash
 git clone https://github.com/yourusername/refund-sentinel.git
-cd refund-sentinel
+cd Revenue recovery
 ```
 
 **2. Install dependencies**
